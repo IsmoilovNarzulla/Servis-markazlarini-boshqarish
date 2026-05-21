@@ -1,0 +1,19 @@
+<odoo>
+    <data>
+        <!-- Top menu item -->
+        <menuitem name="Service" id="service.menu_root"/>
+
+        <!-- Menu categories -->
+        <menuitem name="Center" id="service.center" parent="service.menu_root"/>
+        <menuitem name="State" id="service.state" parent="service.menu_root"/>
+        <menuitem name="Country" id="service.country" parent="service.menu_root"/>
+        <menuitem name="District" id="service.district" parent="service.menu_root"/>
+        <menuitem name="Customer" id="service.customer" parent="service.menu_root"/>
+        <menuitem name="Technician" id="service.technician" parent="service.menu_root"/>
+        <menuitem name="Part" id="service.part" parent="service.menu_root"/>
+        <menuitem name="Order" id="service.order" parent="service.menu_root"/>
+        <menuitem name="Order Line" id="service.order_line" parent="service.menu_root"/>
+        <menuitem name="Order Rating" id="service.order_rating" parent="service.menu_root"/>
+        <menuitem name="Payment" id="service.payment" parent="service.menu_root"/>
+    </data>
+</odoo>

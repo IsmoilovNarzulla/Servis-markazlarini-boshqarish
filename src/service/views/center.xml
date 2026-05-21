@@ -44,7 +44,7 @@
 
     <!-- actions opening views on models -->
 
-    <record model="ir.actions.act_window" id="service.action_window">
+    <record model="ir.actions.act_window" id="service.center_action_window">
       <field name="name">service window</field>
       <field name="res_model">center</field>
       <field name="view_mode">list,form</field>
@@ -53,7 +53,7 @@
 
     <!-- server action to the one above -->
 
-    <record model="ir.actions.server" id="service.action_server">
+    <record model="ir.actions.server" id="service.center_action_server">
       <field name="name">service server</field>
       <field name="model_id" ref="model_center"/>
       <field name="state">code</field>
@@ -67,21 +67,18 @@
     </record>
 
 
-    <!-- Top menu item -->
 
-    <menuitem name="service" id="service.menu_root"/>
 
-    <!-- menu categories -->
+<!--    &lt;!&ndash; menu item &ndash;&gt;-->
+<!--    <menuitem name="Service" id="service.menu_root"/>-->
 
-    <menuitem name="Menu 1" id="service.menu_1" parent="service.menu_root"/>
-    <menuitem name="Menu 2" id="service.menu_2" parent="service.menu_root"/>
+<!--    &lt;!&ndash; Menu categories &ndash;&gt;-->
+<!--    <menuitem name="Center" id="service.center" parent="service.menu_root"/>-->
 
-    <!-- actions -->
+    <!-- center actions -->
+    <menuitem name="List" id="service.center_list" parent="service.center" action="service.center_action_window"/>
+    <menuitem name="Server to list" id="service.center_server" parent="service.center" action="service.center_action_server"/>
 
-    <menuitem name="List" id="service.menu_1_list" parent="service.menu_1"
-              action="service.action_window"/>
-    <menuitem name="Server to list" id="service" parent="service.menu_2"
-              action="service.action_server"/>
 
   </data>
 </odoo>
